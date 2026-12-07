@@ -1,0 +1,16 @@
+#options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 400px;
+}
+
+#options button {
+    padding: 12px;
+    text-align: left;
+    cursor: pointer;
+}
+
+#score {
+    text-align: center;
+}
