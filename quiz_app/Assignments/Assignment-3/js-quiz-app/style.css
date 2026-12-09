@@ -1,0 +1,100 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: #e9eef5;
+  color: #222222;
+  margin: 0;
+  padding: 20px;
+}
+
+h1 {
+  text-align: center;
+}
+
+/* White box that holds the quiz */
+.box {
+  background-color: white;
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 25px;
+  border-radius: 10px;
+  border: 1px solid #cccccc;
+}
+
+.top-row {
+  display: flex;
+  justify-content: space-between;
+  color: #666666;
+  margin-bottom: 15px;
+}
+
+/* Option buttons */
+.option {
+  display: block;
+  width: 100%;
+  text-align: left;
+  font-size: 16px;
+  padding: 12px;
+  margin-bottom: 10px;
+  background-color: white;
+  border: 2px solid #cccccc;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.option:hover {
+  border-color: #2f4bd8;
+}
+
+/* Green when correct, red when wrong */
+.option.correct {
+  background-color: #c8f0d3;
+  border-color: green;
+}
+
+.option.wrong {
+  background-color: #f8c9c9;
+  border-color: red;
+}
+
+.feedback {
+  font-weight: bold;
+  min-height: 20px;
+}
+
+.feedback.good {
+  color: green;
+}
+
+.feedback.bad {
+  color: red;
+}
+
+/* Next and Restart buttons */
+.main-btn {
+  background-color: #2f4bd8;
+  color: white;
+  font-size: 16px;
+  padding: 12px 20px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.main-btn:disabled {
+  background-color: #aaaaaa;
+  cursor: not-allowed;
+}
+
+/* Final score screen */
+#result {
+  text-align: center;
+}
+
+#result h2 {
+  margin-bottom: 20px;
+}
+
+/* Makes the hidden attribute work on boxes */
+[hidden] {
+  display: none;
+}
