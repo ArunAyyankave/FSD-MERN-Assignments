@@ -1,0 +1,140 @@
+
+*{
+    margin: 0;
+    padding: 0;
+    padding: border-box;
+}
+
+body{
+    min-height: 100vh;
+    background-color:#f4f6fb ;
+    font-family: Arial, sans-serif;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.quiz-container{
+    width: 90%;
+    max-width: 500px;
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin: o auto;
+}
+.quiz-header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+
+#question-number,
+#score-display{
+    font-size: 14px;
+    font-weight: bold;
+    color: #555;
+}
+
+.progress-container{
+    width: 100%;
+    height: 8px;
+    background-color:#e5e7eb ;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    overflow: hidden;
+}
+
+#progress-bar{
+    width: 0%;
+    height: 100%;
+    background-color: #4f46e5;
+    border-radius: 10px;
+    transition: width 0.6s ease;
+}
+
+#question-text{
+    font-size: 20px;
+    color: #222;
+    margin-bottom: 20px;
+    line-height: 1.5;
+}
+
+#option-container{
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+#option-container button{
+    width: 100%;
+    padding: 12px;
+    background-color: white;
+    border: 1px solid  #d1d5db;
+    border-radius: 8px;
+    font-size: 15px;
+    text-align: left;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#option-container button:hover{
+    background-color:#eef2ff;
+    border-color: #4f46e5;
+}
+
+#feedback{
+    margin-top: 15px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+#next-btn{
+    width: 100%;
+    padding: 12px;
+    margin-top: 20px;
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#next-btn:disabled {
+    background-color: #a5a5a5;
+    cursor: not-allowed;
+}
+
+#result-screen{
+    text-align: center;
+}
+#result-screen h2{
+    font-size: 24px;
+    color: #222;
+    margin-bottom: 20px;
+}
+
+#restart-btn{
+    width: 100%;
+    padding: 12px;
+    background-color: #4f46e5;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+
+}
+
+#next-btn:hover,
+#restart-btn:hover {
+    background-color: #3730a3;
+}
+
+.hidden{
+    display: none;
+}
