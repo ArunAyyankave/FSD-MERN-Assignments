@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <link rel="stylesheet" href="style.css">
+    <title>Shopping Cart | FashionHub</title>
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <a href="../Home Page/home.html" class="logo">FashionHub</a>
+
+        <nav class="nav-links">
+
+            <a href="../Products Catalog/productCatalog.html?category=men">Men</a>
+
+            <a href="../Products Catalog/productCatalog.html?category=women">Women</a>
+
+            <a href="../Products Catalog/productCatalog.html?category=accessories">Accessories</a>
+
+            <a href="../About Us/about.html">About</a>
+
+            <a href="../Contact Us/contactUs.html">Contact</a>
+
+        </nav>
+
+        
+        <div class="nav-icons">
+
+            <!-- Search -->
+            <a href="../Products Catalog/productCatalog.html"
+            class="navigationButton"
+            aria-label="Search">
+
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+
+                    <circle cx="11" cy="11" r="8"></circle>
+                    <path d="m21 21-4.35-4.35"></path>
+
+                </svg>
+            </a>
+
+
+            <!-- Wishlist -->
+            <a href="../Wishlist/wishlist.html"
+            class="navigationButton"
+            aria-label="Wishlist">
+
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+
+                    <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"></path>
+
+                </svg>
+            </a>
+
+
+            <!-- Shopping Cart -->
+            <a href="../Shopping Cart/shoppingCart.html"
+            class="navigationButton"
+            aria-label="Shopping Cart">
+
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+
+                    <path d="M5 8h14l1 13H4L5 8z"></path>
+                    <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+
+                </svg>
+
+                <span id="cart-count">0</span>
+
+            </a>
+
+
+            <!-- Account -->
+            <a href="../Login/login.html"
+            class="navigationButton"
+            aria-label="Account">
+
+                <svg width="20" height="20" viewBox="0 0 24 24"
+                    fill="none" stroke="currentColor" stroke-width="2"
+                    stroke-linecap="round" stroke-linejoin="round">
+
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+
+                </svg>
+            </a>
+
+        </div>
+
+    </header>
+
+    <!-- Shopping Cart -->
+    <main class="cart-section">
+
+        <h2>Your Cart</h2>
+
+        <div class="cart-layout">
+
+            <!-- Cart Items -->
+            <section class="cart-items" id="cartItems">
+
+                <!-- Cart Item 1 -->
+                <article class="cart-item">
+
+                    <img src="../images/black-blazer.jpg"
+                         alt="Tailored Black Blazer">
+
+                    <div class="item-details">
+                        <h3>Tailored Black Blazer</h3>
+                        <p>Size: M | Color: Onyx</p>
+
+                        <div class="quantity-control">
+                            <button type="button">−</button>
+                            <span>1</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+
+                    <div class="item-price">
+                        <span class="old-price">$350.00</span>
+                        <span class="new-price">$280.00</span>
+
+                        <button class="remove-button" type="button">
+                            &#128465; REMOVE
+                        </button>
+                    </div>
+
+                </article>
+
+                <!-- Cart Item 2 -->
+                <article class="cart-item">
+
+                    <img src="../images/white-sneakers.jpg"
+                         alt="Minimalist Leather Sneaker">
+
+                    <div class="item-details">
+                        <h3>Minimalist Leather Sneaker</h3>
+                        <p>Size: 42 | Color: Pure White</p>
+
+                        <div class="quantity-control">
+                            <button type="button">−</button>
+                            <span>1</span>
+                            <button type="button">+</button>
+                        </div>
+                    </div>
+
+                    <div class="item-price">
+                        <span class="old-price">$150.00</span>
+                        <span class="new-price">$120.00</span>
+
+                        <button class="remove-button" type="button">
+                            &#128465; REMOVE
+                        </button>
+                    </div>
+
+                </article>
+
+            </section>
+
+            <!-- Order Summary -->
+            <aside class="order-summary">
+
+                <h2>Order Summary</h2>
+
+                <div class="summary-row">
+                    <span id="subtotal-label">Subtotal (0 items)</span>
+                    <strong id="subtotal">$0.00</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Estimated Tax</span>
+                    <strong id="tax">$0.00</strong>
+                </div>
+
+                <div class="summary-row">
+                    <span>Shipping</span>
+                    <strong>Complimentary</strong>
+                </div>
+
+                <div class="discount-row">
+                    <span id="discount-label">Discount Applied (WELCOME10)</span>
+                    <strong id="discount">$0.00</strong>
+                </div>
+
+                <div class="total-row">
+                    <span>Total</span>
+
+                    <div>
+                        <del id="old-total">$0.00</del>
+                        <strong id="total">$0.00</strong>
+                    </div>
+                </div>
+
+                <!-- Promo Code -->
+                <div class="promo-code">
+                    <input type="text" id="promoInput" placeholder="Promo Code">
+                    <button type="button" id="applyPromo">APPLY</button>
+                </div>
+
+                <!-- Checkout Button -->
+                <button class="checkout-button" type="button">
+                    PROCEED TO CHECKOUT &#8594;
+                </button>
+
+                <p class="secure-text">
+                    Secure checkout powered by Stripe.
+                </p>
+
+            </aside>
+
+        </div>
+
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-content">
+
+            <div class="footer-brand">
+                <h2>FashionHub</h2>
+
+                <p>
+                    © 2024 FashionHub. All rights reserved.
+                    High-fashion utility for the modern era.
+                </p>
+            </div>
+
+            <nav class="footer-links">
+                <a href="#">Sustainability</a>
+                <a href="#">Size Guide</a>
+                <a href="#">Shipping & Returns</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">FAQ</a>
+            </nav>
+
+        </div>
+
+    </footer>
+    
+    <script src="shoppingCart.js"></script>
+
+</body>
+</html>

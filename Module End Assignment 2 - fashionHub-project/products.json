@@ -1,0 +1,133 @@
+[
+  {
+    "id": 1,
+    "name": "Structured Utility Jacket",
+    "department": "Men",
+    "category": "Outerwear",
+    "price": 450,
+    "originalPrice": null,
+    "rating": null,
+    "imageUrl": "../images/Jacket.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Oversized Poplin Shirt",
+    "department": "Men",
+    "category": "Tops",
+    "price": 180,
+    "originalPrice": null,
+    "rating": null,
+    "imageUrl": "../images/Shirt.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Tailored Wide-Leg Trousers",
+    "department": "Men",
+    "category": "Bottoms",
+    "price": 280,
+    "originalPrice": null,
+    "rating": null,
+    "imageUrl": "../images/Trousers.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Monolith Leather Boots",
+    "department": "Men",
+    "category": "Footwear",
+    "price": 650,
+    "originalPrice": null,
+    "rating": null,
+    "imageUrl": "../images/Shoes.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Obsidian Leather Tote",
+    "department": "Accessories",
+    "category": "Accessories",
+    "price": 450,
+    "originalPrice": null,
+    "rating": 4.9,
+    "imageUrl": "../images/Tot.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Aero Silver Hoops",
+    "department": "Accessories",
+    "category": "Accessories",
+    "price": 120,
+    "originalPrice": null,
+    "rating": 4.7,
+    "imageUrl": "../images/Hoops.jpg"
+  },
+  {
+    "id": 7,
+    "name": "Vanguard Shades",
+    "department": "Accessories",
+    "category": "Accessories",
+    "price": 185,
+    "originalPrice": 220,
+    "rating": 4.5,
+    "imageUrl": "../images/Shades.jpg"
+  },
+  {
+    "id": 8,
+    "name": "Monochrome Silk Scarf",
+    "department": "Accessories",
+    "category": "Accessories",
+    "price": 85,
+    "originalPrice": null,
+    "rating": 5.0,
+    "imageUrl": "../images/Scarf.jpg"
+  }  ,
+  {
+    "id": 9,
+    "name": "Structured Wool Coat",
+    "department": "Women",
+    "category": "Clothing",
+    "price": 890,
+    "originalPrice": null,
+    "rating": null,
+    "imageUrl": "../images/coat.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Chronograph Zero Watch",
+    "department": "Accessories",
+    "category": "Accessories",
+    "price": 320,
+    "originalPrice": null,
+    "rating": null,
+    "imageUrl": "../images/watch.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Aero Trainer",
+    "department": "Women",
+    "category": "Footwear",
+    "price": 210,
+    "originalPrice": null,
+    "rating": null,
+    "imageUrl": "../images/sneakers.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Tailored Black Blazer",
+    "department": "Women",
+    "category": "Clothing",
+    "price": 280,
+    "originalPrice": 350,
+    "rating": null,
+    "imageUrl": "../images/black-blazer.jpg"
+  },
+
+  {
+    "id": 13,
+    "name": "Structured Wool Coat - Beige",
+    "department": "Women",
+    "category": "Clothing",
+    "price": 1250,
+    "originalPrice": null,
+    "rating": 4.8,
+    "imageUrl": "../images/structured-wool-coat.jpg"
+}
+]

@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Product Details | FashionHub</title>
+
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <nav class="navbar">
+
+            <!-- Logo -->
+            <a href="../Home Page/home.html" class="logo">FashionHub</a>
+
+            <!-- Navigation Links -->
+            <ul class="nav-links">
+                <li><a href="../Products Catalog/productCatalog.html?category=men">Men</a></li>
+
+                <li><a href="../Products Catalog/productCatalog.html?category=women" class="active">Women</a></li>
+
+                <li><a href="../Products Catalog/productCatalog.html?category=accessories">Accessories</a></li>
+
+                <li><a href="../About Us/about.html">About</a></li>
+
+                <li><a href="../Contact Us/contactUs.html">Contact</a></li>
+            </ul>
+
+            <!-- Navigation Icons -->
+            <div class="nav-icons">
+
+                <!-- Wishlist -->
+                <a href="../Wishlist/wishlist.html" aria-label="Wishlist">
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+
+                        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"></path>
+
+                    </svg>
+                </a>
+
+
+                <!-- Shopping Cart -->
+                <a href="../Shopping Cart/shoppingCart.html" aria-label="Cart">
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+
+                        <path d="M5 8h14l1 13H4L5 8z"></path>
+                        <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+
+                    </svg>
+
+                    <span id="cart-count">0</span>
+
+                </a>
+
+
+                <!-- Profile -->
+                <a href="../Login/login.html" aria-label="Profile">
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+
+                    </svg>
+                </a>
+
+            </div>
+
+        </nav>
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="product-page">
+
+        <!-- Breadcrumbs -->
+        <div class="breadcrumbs">
+            <a href="../Products Catalog/productCatalog.html?category=women">Women</a>
+            <span>›</span>
+            <a href="../Products Catalog/productCatalog.html?category=women">Outerwear</a>
+            <span>›</span>
+            <strong>Structured Wool Coat</strong>
+        </div>
+
+
+        <!-- Product Section -->
+        <section class="product-container">
+
+            <!-- Product Gallery -->
+            <div class="product-gallery">
+
+                <div class="thumbnail-gallery">
+
+                    <img src="../images/coat-main.jpg"
+                         alt="Coat fabric"
+                         class="thumbnail active">
+
+                    <img src="../images/coat-detail.jpg"
+                         alt="Coat button detail"
+                         class="thumbnail">
+
+                    <img src="../images/coat-back.jpg"
+                         alt="Back view of coat"
+                         class="thumbnail">
+
+                </div>
+
+                <div class="main-image">
+
+                    <img src="../images/structured-wool-coat.jpg"
+                         alt="Structured Wool Coat">
+
+                    <button class="zoom-button" aria-label="Zoom image">
+                        &#9906;
+                    </button>
+
+                </div>
+
+            </div>
+
+
+            <!-- Product Information -->
+            <div class="product-info">
+
+                <div class="brand-name">MAISON LUXE</div>
+
+                <div class="title-row">
+                    <h1>Structured Wool Coat</h1>
+
+                    <button class="wishlist-button" aria-label="Add to wishlist">
+                        &#9825;
+                    </button>
+                </div>
+
+
+                <!-- Rating -->
+                <div class="rating">
+                    <span class="stars">★★★★☆</span>
+                    <span>4.8 (124 Reviews)</span>
+                    <span class="separator">•</span>
+                    <span class="stock-status">● In Stock</span>
+                </div>
+
+
+                <!-- Price -->
+                <div class="product-price">
+                    $1,250.00
+                </div>
+
+
+                <!-- Colour Selection -->
+                <div class="selection-section">
+
+                    <h4>COLOR: <span id="selectedColor">OBSIDIAN BLACK</span></h4>
+
+                    <div class="color-options">
+                        <button class="color-circle black active" aria-label="Black"></button>
+                        <button class="color-circle light-grey" aria-label="Light grey"></button>
+                        <button class="color-circle brown" aria-label="Brown"></button>
+                    </div>
+
+                </div>
+
+
+                <!-- Size Selection -->
+                <div class="selection-section">
+
+                    <div class="size-heading">
+                        <h4>SIZE: <span id="selectedSize">38 (FR)</span></h4>
+                        <a href="#">Size Guide</a>
+                    </div>
+
+                    <div class="size-options">
+                        <button class="size-option">34</button>
+                        <button class="size-option">36</button>
+                        <button class="size-option selected">38</button>
+                        <button class="size-option">40</button>
+                        <button class="size-option" disabled>42</button>
+                    </div>
+
+                </div>
+
+
+                <!-- Quantity -->
+                <div class="quantity-section">
+
+                    <h4>QUANTITY</h4>
+
+                    <div class="quantity-control">
+                        <button aria-label="Decrease quantity">−</button>
+                        <span>1</span>
+                        <button aria-label="Increase quantity">+</button>
+                    </div>
+
+                </div>
+
+
+                <!-- Action Buttons -->
+                <div class="action-buttons">
+                    <button class="add-cart-button">ADD TO CART</button>
+                    <button class="buy-now-button">BUY NOW</button>
+                </div>
+
+
+                <!-- Product Information -->
+                <div class="product-accordions">
+
+                    <details open>
+                        <summary>Description</summary>
+
+                        <p>
+                            An architectural approach to winter outerwear.
+                            This structured coat is crafted from a dense,
+                            premium wool blend that maintains its sharp lines
+                            while offering exceptional warmth. Featuring a
+                            hidden placket, minimal hardware, and an oversized
+                            lapel for a modern silhouette.
+                        </p>
+                    </details>
+
+
+                    <details>
+                        <summary>Details &amp; Care</summary>
+
+                        <p>
+                            Material: Premium wool blend.<br>
+                            Fit: Relaxed tailored fit.<br>
+                            Care: Dry clean only.<br>
+                            Store in a cool, dry place.
+                        </p>
+                    </details>
+
+
+                    <details>
+                        <summary>Shipping &amp; Returns</summary>
+
+                        <p>
+                            Standard delivery takes 3–5 business days.
+                            Returns are accepted within 14 days of delivery
+                            provided the product is unused and in its
+                            original condition.
+                        </p>
+                    </details>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer class="footer">
+
+        <div class="footer-container">
+
+            <div class="footer-brand">
+                <h2>FashionHub</h2>
+
+                <p>
+                    High-fashion utility for the modern era.
+                    Curated collections for the discerning minimalist.
+                </p>
+
+                <small>
+                    © 2024 FashionHub. All rights reserved.
+                    High-fashion utility for the modern era.
+                </small>
+            </div>
+
+
+            <div class="footer-links">
+                <a href="#">Sustainability</a>
+                <a href="#">Size Guide</a>
+            </div>
+
+            <div class="footer-links">
+                <a href="#">Shipping &amp; Returns</a>
+                <a href="#">Privacy Policy</a>
+            </div>   
+
+            <div class="footer-links">
+                <a href="#">Terms of Service</a>
+                <a href="#">FAQ</a>
+            </div>
+
+        </div>
+
+    </footer>
+
+    <script src="productDetails.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Montserrat:wght@700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <title>Products Catalog - FashionHub</title>
+</head>
+
+<body>
+
+    <header class="mainNavigation">
+
+        <nav class="navigationContainer">
+
+            <a href="../Home Page/home.html" class="logoLink">
+                <span class="logoText">FashionHub</span>
+            </a>
+
+            <div class="desktopLinks">
+
+            <a href="productCatalog.html?category=men" class="navigationLink" id="menLink">Men</a>
+
+            <a href="../Product Details/productDetails.html" class="navigationLink">Women</a>
+
+            <a href="productCatalog.html?category=accessories" class="navigationLink activeLink" id="accessoriesLink">Accessories</a>
+
+            <a href="../About Us/about.html" class="navigationLink">About</a>
+
+            <a href="../Contact Us/contactUs.html" class="navigationLink">Contact</a>
+
+        </div>
+
+            <div class="trailingActions">
+
+                <!-- Search -->
+                <div class="searchContainer">
+                    <button id="search-btn" class="navigationButton" aria-label="Search">
+                        &#9906;
+                    </button>
+                    <input type="text" id="searchInput" placeholder="Search..." class="searchInput"
+>
+                </div>
+
+                <!-- Wishlist -->
+                <a href="../Wishlist/wishlist.html"
+                class="navigationButton"
+                aria-label="Wishlist">
+
+                    <svg id="wishlist-icon" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+
+                        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"></path>
+
+                    </svg>
+                </a>
+
+                <!-- Cart -->
+                <a href="../Shopping Cart/shoppingCart.html"
+                class="navigationButton"
+                aria-label="Cart">
+
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+
+                        <path d="M5 8h14l1 13H4L5 8z"></path>
+                        <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+
+                    </svg>
+
+                    <span id="cart-count">0</span>
+                </a>
+
+                <!-- Profile -->
+                <a href="../Login/login.html"
+                class="navigationButton"
+                aria-label="Profile">
+
+                    <svg id="profile-icon" width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+
+                    </svg>
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- Main Content -->
+    <main class="catalogMain">
+
+        <!-- Breadcrumb Navigation -->
+        <section class="breadcrumbSection">
+
+            <div class="breadcrumbContainer">
+
+                <a href="../Home Page/home.html" class="breadcrumbLink">Home</a>
+
+                <span class="breadcrumbArrow">&gt;</span>
+
+                <a href="productCatalog.html" class="breadcrumbLink">Catalog</a>
+
+                <span class="breadcrumbArrow">&gt;</span>
+
+                <span class="breadcrumbCurrent">Accessories</span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Catalog Layout -->
+        <section class="catalogSection">
+
+            <!-- Sidebar Filters -->
+            <aside class="filterSidebar">
+
+                <h2 class="filterHeading">Filters</h2>
+
+
+                <!-- Category Filter -->
+                <div class="filterGroup">
+
+                    <h3 class="filterSubHeading">CATEGORY</h3>
+
+                    <div class="categoryFilterList">
+
+                        <button class="categoryButton activeCategory" data-category="all">
+                            All
+                        </button>
+
+                        <button class="categoryButton" data-category="Electronics">
+                            Electronics
+                        </button>
+
+                        <button class="categoryButton" data-category="Clothing">
+                            Clothing
+                        </button>
+
+                        <button class="categoryButton" data-category="Footwear">
+                            Footwear
+                        </button>
+
+                        <button class="categoryButton" data-category="Books">
+                            Books
+                        </button>
+
+                        <button class="categoryButton" data-category="Accessories">
+                            Accessories
+                        </button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Price Filter -->
+                <div class="filterGroup">
+
+                    <h3 class="filterSubHeading">PRICE</h3>
+
+                    <div class="priceRangeContainer">
+
+                        <input
+                            type="range"
+                            class="priceRangeInput"
+                            min="0"
+                            max="1000"
+                            value="500"
+                        >
+
+                        <div class="priceRangeLabels">
+
+                            <span>$0</span>
+
+                            <span>$1,000+</span>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Color Filter -->
+                <div class="filterGroup colorFilterGroup">
+
+                    <h3 class="filterSubHeading">COLOR</h3>
+
+                    <div class="colorOptions">
+
+                        <button class="colorCircle blackColor" aria-label="Black"></button>
+
+                        <button class="colorCircle whiteColor" aria-label="White"></button>
+
+                        <button class="colorCircle beigeColor" aria-label="Beige"></button>
+
+                        <button class="colorCircle greyColor" aria-label="Grey"></button>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Apply Filters Button -->
+                <button class="applyFiltersButton">
+                    Apply Filters
+                </button>
+
+            </aside>
+
+
+            <!-- Product Grid Section -->
+            <div class="productContent">
+
+
+                <!-- Product Toolbar -->
+                <div class="productToolbar">
+
+                    <p class="productCount" id="productCount">
+                        Loading products...
+                    </p>
+
+                    <div class="sortContainer">
+
+                        <label for="sortProducts">Sort by:</label>
+
+                        <select id="sortProducts" class="sortSelect">
+
+                            <option value="newest">Newest</option>
+
+                        </select>
+
+                    </div>
+
+                </div>
+
+
+                <!-- Product Grid -->
+                <div class="productGrid" id="productGrid">
+
+                    <!-- Products will be dynamically displayed here -->
+
+                </div>
+
+                <!-- No Products Message -->
+                <p id="noProductsMessage" style="display: none;">
+                    No products found.
+                </p>
+
+
+                <!-- Pagination -->
+                <div class="pagination">
+
+                    <button class="paginationButton">&lsaquo;</button>
+
+                    <button class="paginationButton activePage">1</button>
+
+                    <button class="paginationButton">2</button>
+
+                    <button class="paginationButton">3</button>
+
+                    <span class="paginationDots">...</span>
+
+                    <button class="paginationButton">8</button>
+
+                    <button class="paginationButton">&rsaquo;</button>
+
+                </div>
+
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="siteFooter">
+
+        <div class="footerTop">
+
+            <div class="footerBrand">
+                <h2>FashionHub</h2>
+                <p>High-fashion utility for the modern era.</p>
+            </div>
+
+            <div class="footerLinks">
+                <a href="#">Sustainability</a>
+                <a href="#">Size Guide</a>
+                <a href="#">Shipping & Returns</a>
+                <a href="#">Privacy Policy</a>
+                <a href="#">Terms of Service</a>
+                <a href="#">FAQ</a>
+            </div>
+
+        </div>
+
+        <div class="footerBottom">
+            <p>© 2024 FashionHub. All rights reserved. High-fashion utility for the modern era.</p>
+        </div>
+
+    </footer>
+
+    <script src="./productCatalog.js"></script>
+
+</body>
+
+</html>

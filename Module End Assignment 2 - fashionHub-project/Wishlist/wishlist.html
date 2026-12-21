@@ -1,0 +1,342 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+    <title>Wishlist | FashionHub</title>
+
+</head>
+
+<body>
+
+    <header class="header">
+
+        <nav class="navbar">
+
+            <a href="../Home Page/home.html" class="logo">FashionHub</a>
+
+            <ul class="nav-links">
+
+                <li><a href="../Products Catalog/productCatalog.html?category=men">Men</a></li>
+
+                <li><a href="../Product Details/productDetails.html">Women</a></li>
+
+                <li><a href="../Products Catalog/productCatalog.html?category=accessories">Accessories</a></li>
+
+                <li><a href="../About Us/about.html">About</a></li>
+
+                <li><a href="../Contact Us/contactUs.html">Contact</a></li>
+
+            </ul>
+
+       
+            <div class="nav-icons">
+
+                <!-- Wishlist -->
+                <a href="../Wishlist/wishlist.html"
+                class="navigationButton"
+                aria-label="Wishlist">
+
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+
+                        <path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.7l-1.1-1.1a5.5 5.5 0 0 0-7.8 7.8l1.1 1.1L12 21l7.8-7.5 1.1-1.1a5.5 5.5 0 0 0-.1-7.8Z"></path>
+
+                    </svg>
+                </a>
+
+
+                <!-- Shopping Cart -->
+                <a href="../Shopping Cart/shoppingCart.html"
+                    class="navigationButton"
+                    aria-label="Shopping Cart">
+
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+
+                        <path d="M5 8h14l1 13H4L5 8z"></path>
+                        <path d="M9 8V6a3 3 0 0 1 6 0v2"></path>
+
+                    </svg>
+
+                    <span id="cart-count">0</span>
+                </a>
+
+
+                <!-- Profile -->
+                <a href="../Login/login.html"
+                class="navigationButton"
+                aria-label="Account">
+
+                    <svg width="20" height="20" viewBox="0 0 24 24"
+                        fill="none" stroke="currentColor" stroke-width="2"
+                        stroke-linecap="round" stroke-linejoin="round">
+
+                        <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+
+                    </svg>
+                </a>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+    <main class="wishlist-page">
+
+        <!-- Wishlist Header -->
+
+        <section class="wishlist-header">
+
+            <h1>Your Wishlist</h1>
+
+            <p>4 items</p>
+
+        </section>
+
+
+        <!-- Wishlist Products -->
+
+        <section class="wishlist-grid">
+
+
+            <!-- PRODUCT 1 -->
+
+            <article class="wishlist-card">
+
+                <div class="product-image">
+
+                    <img src="../images/coat.jpg"
+                        alt="Structured Wool Coat">
+
+                    <button class="remove-button" aria-label="Remove item">
+                        &times;
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <p class="category">OUTERWEAR</p>
+
+                    <h3>Structured Wool Coat</h3>
+
+                    <p class="price">$890.00</p>
+
+                    <p class="stock-status">
+                        <span class="stock-dot"></span>
+                        In Stock
+                    </p>
+
+                    <button class="cart-button">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 2 -->
+
+            <article class="wishlist-card">
+
+                <div class="product-image">
+
+                    <img src="../images/tote.jpg"
+                        alt="Essential Leather Tote">
+
+                    <button class="remove-button" aria-label="Remove item">
+                        &times;
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <p class="category">ACCESSORIES</p>
+
+                    <h3>Essential Leather Tote</h3>
+
+                    <div class="price-container">
+
+                        <p class="discount-price">$450.00</p>
+
+                        <p class="old-price">$550.00</p>
+
+                    </div>
+
+                    <p class="stock-status">
+                        <span class="stock-dot"></span>
+                        In Stock
+                    </p>
+
+                    <button class="cart-button">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 3 -->
+
+            <article class="wishlist-card">
+
+                <div class="product-image">
+
+                    <img src="../images/watch.jpg"
+                        alt="Chronograph Zero Watch">
+
+                    <button class="remove-button" aria-label="Remove item">
+                        &times;
+                    </button>
+
+                </div>
+
+                <div class="product-info">
+
+                    <p class="category">JEWELRY</p>
+
+                    <h3>Chronograph Zero</h3>
+
+                    <p class="price">$320.00</p>
+
+                    <p class="stock-status low-stock">
+                        <span class="stock-dot"></span>
+                        Low Stock
+                    </p>
+
+                    <button class="cart-button">
+                        Add to Cart
+                    </button>
+
+                </div>
+
+            </article>
+
+
+            <!-- PRODUCT 4 -->
+
+            <article class="wishlist-card">
+
+                <div class="product-image">
+
+                    <img src="../images/sneakers.jpg"
+                        alt="Aero Trainer Shoes">
+
+                    <button class="remove-button" aria-label="Remove item">
+                        &times;
+                    </button>
+
+                    <div class="out-of-stock-overlay">
+                        Out of Stock
+                    </div>
+
+                </div>
+
+                <div class="product-info">
+
+                    <p class="category">FOOTWEAR</p>
+
+                    <h3>Aero Trainer</h3>
+
+                    <p class="price"> $210.00</p>
+
+                    <p class="stock-status out-stock">
+                        <span class="stock-dot"></span>
+                        Out of Stock
+                    </p>
+
+                    <button class="cart-button disabled-button" disabled>
+                        Out of Stock
+                    </button>
+
+                </div>
+
+            </article>
+
+
+        </section>
+
+    </main>
+
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer class="footer">
+
+        <div class="footer-container">
+
+
+            <!-- Footer Brand -->
+
+            <div class="footer-brand">
+
+                <h2>FashionHub</h2>
+
+                <p>
+                    High-fashion utility for the modern era.
+                    Curated collections for the discerning minimalist.
+                </p>
+
+                <small>
+                    © 2024 FashionHub. All rights reserved.
+                    High-fashion utility for the modern era.
+                </small>
+
+            </div>
+
+
+            <!-- Footer Links -->
+
+            <div class="footer-links">
+
+                <a href="#">Sustainability</a>
+
+                <a href="#">Size Guide</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#">Shipping &amp; Returns</a>
+
+                <a href="#">FAQ</a>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <a href="#">Privacy Policy</a>
+
+                <a href="#">Terms of Service</a>
+
+            </div>
+
+
+        </div>
+
+    </footer>
+
+    <script src="wishlist.js"></script>
+
+</body>
+
+</html>
