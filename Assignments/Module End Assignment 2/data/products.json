@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "Wireless Noise-Canceling Headphones",
+    "category": "Electronics",
+    "price": 149.99,
+    "originalPrice": 199.99,
+    "rating": 4.8,
+    "imageUrl": "assets/images/products/headphones.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Smart Fitness Watch Pro",
+    "category": "Electronics",
+    "price": 129.00,
+    "originalPrice": 179.00,
+    "rating": 4.6,
+    "imageUrl": "assets/images/products/smartwatch.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Mechanical RGB Keyboard",
+    "category": "Electronics",
+    "price": 89.50,
+    "originalPrice": 119.00,
+    "rating": 4.7,
+    "imageUrl": "assets/images/products/keyboard.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Structured Utility Jacket",
+    "category": "Clothing",
+    "price": 115.00,
+    "originalPrice": 160.00,
+    "rating": 4.5,
+    "imageUrl": "assets/images/products/product-4.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "Oversized Cotton Hoodie",
+    "category": "Clothing",
+    "price": 54.99,
+    "originalPrice": 75.00,
+    "rating": 4.4,
+    "imageUrl": "assets/images/products/hoodie.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Classic Slim Denim Jeans",
+    "category": "Clothing",
+    "price": 68.00,
+    "originalPrice": 95.00,
+    "rating": 4.3,
+    "imageUrl": "assets/images/products/denim-jeans.jpg"
+  },
+  {
+    "id": 7,
+    "name": "AirStride Running Sneakers",
+    "category": "Footwear",
+    "price": 94.99,
+    "originalPrice": 130.00,
+    "rating": 4.8,
+    "imageUrl": "assets/images/products/product-1.jpeg"
+  },
+  {
+    "id": 8,
+    "name": "Minimalist Leather Sneakers",
+    "category": "Footwear",
+    "price": 110.00,
+    "originalPrice": 145.00,
+    "rating": 4.6,
+    "imageUrl": "assets/images/products/leather-sneakers.jpg"
+  },
+  {
+    "id": 9,
+    "name": "Chelsea Suede Ankle Boots",
+    "category": "Footwear",
+    "price": 135.00,
+    "originalPrice": 180.00,
+    "rating": 4.7,
+    "imageUrl": "assets/images/products/chelsea-boots.jpg"
+  },
+  {
+    "id": 10,
+    "name": "JavaScript: The Definitive Guide",
+    "category": "Books",
+    "price": 38.99,
+    "originalPrice": 59.99,
+    "rating": 4.9,
+    "imageUrl": "assets/images/products/js-book.jpg"
+  },
+  {
+    "id": 11,
+    "name": "Clean Code Architecture",
+    "category": "Books",
+    "price": 32.50,
+    "originalPrice": 45.00,
+    "rating": 4.7,
+    "imageUrl": "assets/images/products/clean-code-book.jpg"
+  },
+  {
+    "id": 12,
+    "name": "Designing Data-Intensive Apps",
+    "category": "Books",
+    "price": 42.00,
+    "originalPrice": 55.00,
+    "rating": 4.9,
+    "imageUrl": "assets/images/products/data-apps-book.jpg"
+  }
+]

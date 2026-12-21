@@ -1,0 +1,599 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", Arial, sans-serif;
+    color: #111;
+    background-color: #fafafa;
+}
+
+a {
+    color: inherit;
+    text-decoration: none;
+}
+
+.navbar {
+    min-height: 64px;
+}
+
+.navbar-brand {
+    font-size: 1.35rem;
+    letter-spacing: -0.02em;
+}
+
+.nav-link {
+    font-size: 0.9rem;
+    font-weight: 500;
+    color: #444;
+    transition: color 0.15s ease;
+}
+
+.nav-link:hover {
+    color: #000;
+}
+
+.cart-trigger-btn {
+    border-radius: 999px;
+    padding: 0.45rem 1rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+}
+
+.hero {
+    min-height: 400px;
+    background-image: linear-gradient(rgba(17, 17, 17, 0.45), rgba(17, 17, 17, 0.55)),
+        url("../assets/images/campaigns/campaign-1.jpeg");
+    background-size: cover;
+    background-position: center 35%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 2rem 1rem;
+}
+
+.hero-content {
+    max-width: 640px;
+    color: #fff;
+}
+
+.hero-badge {
+    display: inline-block;
+    background: rgba(255, 255, 255, 0.18);
+    backdrop-filter: blur(6px);
+    padding: 0.3rem 0.9rem;
+    border-radius: 999px;
+    font-size: 0.78rem;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    margin-bottom: 1rem;
+}
+
+.hero-content h1 {
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.hero-content p {
+    font-size: 0.98rem;
+    color: rgba(255, 255, 255, 0.9);
+    line-height: 1.6;
+    margin-bottom: 1.5rem;
+}
+
+.hero-buttons .btn {
+    padding: 0.7rem 1.75rem;
+    border-radius: 999px;
+    font-size: 0.9rem;
+    font-weight: 500;
+}
+
+.section-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.search-wrapper {
+    position: relative;
+    width: 100%;
+    max-width: 340px;
+}
+
+.search-icon {
+    position: absolute;
+    left: 0.95rem;
+    top: 50%;
+    transform: translateY(-50%);
+    color: #777;
+    pointer-events: none;
+}
+
+.search-input {
+    padding-left: 2.5rem;
+    border-radius: 999px;
+    border-color: #ddd;
+    font-size: 0.9rem;
+}
+
+.search-input:focus {
+    border-color: #111;
+    box-shadow: 0 0 0 0.2rem rgba(17, 17, 17, 0.08);
+}
+
+.filter-btn {
+    border: 1px solid #ddd;
+    background: #fff;
+    color: #333;
+    border-radius: 999px;
+    padding: 0.4rem 1.1rem;
+    font-size: 0.85rem;
+    font-weight: 500;
+    transition: all 0.15s ease;
+}
+
+.filter-btn:hover {
+    border-color: #111;
+    color: #111;
+}
+
+.filter-btn.active {
+    background: #111;
+    border-color: #111;
+    color: #fff;
+}
+
+.product-card {
+    background: #fff;
+    border: 1px solid #ececec;
+    border-radius: 12px;
+    overflow: hidden;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 12px 24px rgba(0, 0, 0, 0.07);
+}
+
+.product-img-wrap {
+    position: relative;
+    aspect-ratio: 4 / 3;
+    background: #f3f3f3;
+    overflow: hidden;
+}
+
+.product-img-wrap img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.3s ease;
+}
+
+.product-card:hover .product-img-wrap img {
+    transform: scale(1.04);
+}
+
+.discount-badge {
+    position: absolute;
+    top: 0.75rem;
+    left: 0.75rem;
+    background: #111;
+    color: #fff;
+    font-size: 0.72rem;
+    font-weight: 600;
+    padding: 0.22rem 0.55rem;
+    border-radius: 6px;
+}
+
+.product-body {
+    padding: 1rem;
+    display: flex;
+    flex-direction: column;
+    flex-grow: 1;
+}
+
+.product-category {
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    color: #777;
+    margin-bottom: 0.25rem;
+}
+
+.product-title {
+    font-size: 0.98rem;
+    font-weight: 600;
+    margin-bottom: 0.4rem;
+    line-height: 1.35;
+}
+
+.product-rating {
+    font-size: 0.82rem;
+    color: #f59e0b;
+    margin-bottom: 0.75rem;
+}
+
+.product-rating span {
+    color: #666;
+    margin-left: 0.25rem;
+}
+
+.product-price-row {
+    display: flex;
+    align-items: baseline;
+    gap: 0.5rem;
+    margin-bottom: 0.9rem;
+    margin-top: auto;
+}
+
+.product-price {
+    font-size: 1.1rem;
+    font-weight: 700;
+    color: #111;
+}
+
+.product-original-price {
+    font-size: 0.85rem;
+    color: #999;
+    text-decoration: line-through;
+}
+
+.add-to-cart-btn {
+    border-radius: 8px;
+    font-size: 0.875rem;
+    font-weight: 500;
+    padding: 0.55rem 1rem;
+}
+
+.cart-item-card {
+    display: flex;
+    gap: 0.85rem;
+    padding: 0.85rem;
+    border: 1px solid #ececec;
+    border-radius: 10px;
+    background: #fff;
+}
+
+.cart-item-img {
+    width: 72px;
+    height: 72px;
+    object-fit: cover;
+    border-radius: 8px;
+    flex-shrink: 0;
+}
+
+.cart-item-details {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.cart-item-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    margin-bottom: 0.2rem;
+}
+
+.cart-item-price {
+    font-size: 0.88rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 0.5rem;
+}
+
+.qty-controls {
+    display: inline-flex;
+    align-items: center;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.qty-btn {
+    border: none;
+    background: #f5f5f5;
+    width: 28px;
+    height: 28px;
+    font-weight: 600;
+    cursor: pointer;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.qty-btn:hover {
+    background: #e5e5e5;
+}
+
+.qty-value {
+    min-width: 28px;
+    text-align: center;
+    font-size: 0.85rem;
+    font-weight: 500;
+}
+
+.remove-item-btn {
+    font-size: 0.78rem;
+    color: #dc3545;
+    background: none;
+    border: none;
+    padding: 0;
+    cursor: pointer;
+}
+
+.remove-item-btn:hover {
+    text-decoration: underline;
+}
+
+.footer-link:hover {
+    color: #111;
+    text-decoration: underline;
+}
+
+@media (max-width: 576px) {
+    .hero {
+        min-height: 320px;
+    }
+
+    .search-wrapper {
+        max-width: 100%;
+    }
+}
+
+.main-container {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+    background-color: #ffffff;
+}
+
+.login-box,
+.register-box {
+    width: 100%;
+    max-width: 400px;
+    background: #fff;
+    border: 1px solid #e5e5e5;
+    border-radius: 12px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.06);
+    overflow: hidden;
+}
+
+.login-content {
+    padding: 2rem 1.75rem 1.5rem;
+}
+
+.register-box {
+    padding: 2rem 1.75rem;
+}
+
+.login-box h1,
+.register-box h1 {
+    font-size: 1.75rem;
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 0.35rem;
+}
+
+.login-box .subtitle,
+.register-box .subtitle {
+    text-align: center;
+    font-size: 0.85rem;
+    color: #666;
+    margin-bottom: 1.5rem;
+}
+
+.form-group {
+    margin-bottom: 1rem;
+}
+
+.form-group label {
+    display: block;
+    font-size: 0.8rem;
+    font-weight: 600;
+    color: #222;
+    margin-bottom: 0.4rem;
+}
+
+.password-label {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0.4rem;
+}
+
+.password-label label {
+    margin-bottom: 0;
+}
+
+.password-label a {
+    font-size: 0.78rem;
+    color: #555;
+}
+
+.password-label a:hover {
+    text-decoration: underline;
+}
+
+.input-box {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 0 0.75rem;
+    background: #fff;
+}
+
+.input-box:focus-within,
+.register-box input:focus {
+    border-color: #111;
+    outline: none;
+}
+
+.input-box span {
+    color: #888;
+    font-size: 0.9rem;
+}
+
+.input-box input {
+    border: none;
+    outline: none;
+    width: 100%;
+    padding: 0.65rem 0;
+    font-size: 0.88rem;
+    background: transparent;
+}
+
+.register-box input {
+    width: 100%;
+    padding: 0.65rem 0.85rem;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 0.88rem;
+}
+
+.remember-me {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    margin-bottom: 1.25rem;
+    font-size: 0.82rem;
+    color: #444;
+}
+
+.login-btn,
+.register-btn {
+    width: 100%;
+    padding: 0.7rem;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    font-size: 0.9rem;
+    font-weight: 600;
+    cursor: pointer;
+}
+
+.login-btn:hover,
+.register-btn:hover {
+    background: #222;
+}
+
+.social-section {
+    margin-top: 1.25rem;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    text-align: center;
+    color: #888;
+    font-size: 0.78rem;
+    margin-bottom: 1rem;
+}
+
+.divider::before,
+.divider::after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.divider span {
+    padding: 0 0.75rem;
+}
+
+.social-buttons {
+    display: flex;
+    gap: 0.75rem;
+}
+
+.social-btn {
+    flex: 1;
+    padding: 0.55rem;
+    background: #fff;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    font-size: 0.85rem;
+    cursor: pointer;
+}
+
+.social-btn:hover {
+    background: #f7f7f7;
+}
+
+.register-link {
+    background: #f9f9f9;
+    border-top: 1px solid #eee;
+    padding: 1rem;
+    text-align: center;
+    font-size: 0.82rem;
+    color: #555;
+}
+
+.login-text {
+    margin-top: 1.25rem;
+    text-align: center;
+    font-size: 0.82rem;
+    color: #555;
+}
+
+.register-link a,
+.login-text a {
+    font-weight: 600;
+    color: #000;
+}
+
+.register-link a:hover,
+.login-text a:hover {
+    text-decoration: underline;
+}
+
+.eye-icon {
+    background: none;
+    border: none;
+    padding: 0;
+    color: #666;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    cursor: pointer;
+    user-select: none;
+}
+
+.eye-icon:hover {
+    color: #111;
+}
+
+.d-none {
+    display: none !important;
+}
+
+.input-box.input-error {
+    border-color: #dc3545;
+}
+
+.auth-error {
+    color: #dc3545;
+    font-size: 0.76rem;
+    margin-top: 0.35rem;
+    margin-bottom: 0;
+    min-height: 1rem;
+}
+
+.auth-success {
+    color: #198754;
+    font-size: 0.82rem;
+    font-weight: 500;
+    text-align: center;
+    margin-top: 0.75rem;
+    margin-bottom: 0;
+}
