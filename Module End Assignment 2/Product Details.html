@@ -1,0 +1,348 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>Product Details | FashionHub</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="css/Styles.css" />
+  </head>
+
+  <body>
+    <!-- Header -->
+    <header class="site-header" id="header">
+      <div class="header-container">
+        <a
+          href="Home%20Page.html"
+          class="brand-logo"
+          aria-label="FashionHub Home"
+        >
+          FashionHub
+        </a>
+
+        <nav class="nav-menu" id="navMenu" aria-label="Main Navigation">
+          <ul class="nav-list">
+            <li class="nav-item">
+              <a href="#categories" class="nav-link">Men</a>
+            </li>
+            <li class="nav-item">
+              <a href="#categories" class="nav-link">Women</a>
+            </li>
+            <li class="nav-item">
+              <a href="/Products%20Catalog.html" class="nav-link"
+                >Accessories</a
+              >
+            </li>
+            <li class="nav-item">
+              <a href="/About%20Us.html" class="nav-link">About</a>
+            </li>
+            <li class="nav-item">
+              <a href="/Contact%20Us.html" class="nav-link">Contact</a>
+            </li>
+          </ul>
+        </nav>
+
+        <div class="header-actions">
+          <div class="header-search">
+            <input
+              type="search"
+              id="searchInput"
+              placeholder="Search products..."
+              aria-label="Search products"
+            />
+          </div>
+          <!-- Wishlist -->
+          <a href="wishlist.html" class="wishlist-icon">
+            ♡
+            <span id="wishlistBadge">0</span>
+          </a>
+
+          <!-- Account -->
+          <button class="action-btn" aria-label="My Account" title="Account">
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+              <circle cx="12" cy="7" r="4"></circle>
+            </svg>
+          </button>
+
+          <a
+            href="shopping cart.html"
+            class="action-btn cart-btn"
+            id="cartToggle"
+            aria-label="Shopping Cart"
+            title="Cart"
+          >
+            <svg
+              class="icon"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path
+                d="M6 2L3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"
+              ></path>
+              <line x1="3" y1="6" x2="21" y2="6"></line>
+              <path d="M16 10a4 4 0 0 1-8 0"></path>
+            </svg>
+            <span class="cart-badge" id="cartCount">0</span>
+          </a>
+          <!-- Mobile Menu Toggle -->
+          <button
+            class="mobile-toggle-btn"
+            id="mobileMenuBtn"
+            aria-label="Toggle navigation menu"
+            aria-expanded="false"
+          >
+            <span class="hamburger-bar"></span>
+            <span class="hamburger-bar"></span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main class="page">
+      <!-- Breadcrumb -->
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="Home%20Page.html">Home</a>
+
+        <span aria-hidden="true">&gt;</span>
+
+        <a href="Accessories.html">Products</a>
+
+        <span aria-hidden="true">&gt;</span>
+
+        <span id="breadcrumbProduct" aria-current="page">
+          Loading product...
+        </span>
+      </nav>
+
+      <!-- Product Details -->
+      <div class="product" id="productDetails">
+        <!-- Product Gallery -->
+        <section class="gallery">
+          <div class="thumbs" id="productThumbs">
+            <button
+              class="thumb"
+              type="button"
+              aria-label="Show product image"
+              aria-pressed="true"
+            >
+              <img id="thumbnailImage" src="" alt="" />
+            </button>
+          </div>
+
+          <div class="hero">
+            <img id="mainProductImage" src="" alt="Product image" />
+          </div>
+        </section>
+
+        <!-- Product Information -->
+        <section class="details">
+          <div class="details-head">
+            <div class="title-block">
+              <p class="brand">FashionHub</p>
+
+              <h1 id="productName">Loading product...</h1>
+            </div>
+
+            <button
+              class="wishlist"
+              type="button"
+              id="wishlistButton"
+              aria-label="Add to wishlist"
+            >
+              ♡
+            </button>
+          </div>
+
+          <!-- Rating -->
+          <div class="rating">
+            <span id="productRating">Rating: --</span>
+
+            <span class="stock"> In Stock </span>
+          </div>
+
+          <!-- Price -->
+          <p class="price" id="productPrice">--</p>
+
+          <p class="price-original" id="originalPrice"></p>
+
+          <!-- Product Options -->
+          <div class="options">
+            <!-- Category -->
+            <div>
+              <p class="label">Category</p>
+
+              <p id="productCategory">--</p>
+            </div>
+
+            <!-- Quantity -->
+            <div>
+              <p class="label">Quantity</p>
+
+              <div class="qty">
+                <button
+                  type="button"
+                  id="decreaseQty"
+                  aria-label="Decrease quantity"
+                >
+                  −
+                </button>
+
+                <span id="quantityValue">1</span>
+
+                <button
+                  type="button"
+                  id="increaseQty"
+                  aria-label="Increase quantity"
+                >
+                  +
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Actions -->
+          <div class="actions">
+            <button class="btn btn-primary" type="button" id="addToCartButton">
+              Add to Cart
+            </button>
+
+            <button class="btn btn-secondary" type="button" id="buyNowButton">
+              Buy Now
+            </button>
+          </div>
+
+          <!-- Product Description -->
+          <div class="accordions">
+            <div>
+              <button
+                class="accordion-trigger"
+                type="button"
+                aria-expanded="true"
+              >
+                <span class="accordion-title"> Description </span>
+
+                <span aria-hidden="true">−</span>
+              </button>
+
+              <p class="description" id="productDescription">
+                Explore this product from FashionHub.
+              </p>
+            </div>
+
+            <div class="accordion-row">
+              <span class="accordion-title"> Details &amp; Care </span>
+            </div>
+
+            <div class="accordion-row">
+              <span class="accordion-title"> Shipping &amp; Returns </span>
+            </div>
+          </div>
+        </section>
+      </div>
+
+      <!-- Loading / Error Message -->
+      <p id="productMessage" role="status"></p>
+
+      <!-- Shopping Cart -->
+      <section class="cart-section" id="cartSection" hidden>
+        <div class="cart-header">
+          <h2>Shopping Cart</h2>
+
+          <button type="button" id="closeCart">Close</button>
+        </div>
+
+        <div id="cartItems">
+          <!-- Cart items rendered by JavaScript -->
+        </div>
+
+        <div class="cart-summary">
+          <h3>
+            Total:
+            <span id="cartTotal">$0.00</span>
+          </h3>
+        </div>
+      </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="contact">
+      <div class="footer-container">
+        <div class="footer-grid">
+          <div class="footer-col footer-col-brand">
+            <a href="Home%20Page.html" class="brand-logo footer-logo">
+              FashionHub
+            </a>
+
+            <p class="footer-manifesto">
+              High-fashion utility for the modern era.
+              <br />
+              Minimalist aesthetics meeting uncompromising quality.
+            </p>
+
+            <p class="footer-copyright">
+              &copy; 2024 FashionHub. All rights reserved.
+            </p>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-heading">Support</h4>
+
+            <ul class="footer-links">
+              <li><a href="#" class="footer-link">FAQ</a></li>
+              <li><a href="#" class="footer-link">Shipping & Returns</a></li>
+              <li><a href="#" class="footer-link">Size Guide</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col">
+            <h4 class="footer-heading">Company</h4>
+
+            <ul class="footer-links">
+              <li><a href="About%20Us.html" class="footer-link">About</a></li>
+              <li><a href="#" class="footer-link">Sustainability</a></li>
+              <li><a href="#" class="footer-link">Terms of Service</a></li>
+              <li><a href="#" class="footer-link">Privacy Policy</a></li>
+            </ul>
+          </div>
+
+          <div class="footer-col footer-col-connect">
+            <h4 class="footer-heading">Connect</h4>
+
+            <address class="footer-address">
+              123 Innovation Ave
+              <br />
+              NY, NY 10001
+              <br />
+              +1 (555) 019-2834
+            </address>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script src="js/product details.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
