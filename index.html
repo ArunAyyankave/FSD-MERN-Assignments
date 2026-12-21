@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Web Development Quiz</title>
+
+    <!-- Connect CSS file -->
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+
+    <!-- Main quiz container -->
+    <div class="quiz-container">
+
+        <!-- Quiz heading -->
+        <h1>Web Development Quiz</h1>
+
+        <!-- Display current question number -->
+        <p id="question-number"></p>
+
+        <!-- Display question text -->
+        <h2 id="question"></h2>
+
+        <!-- JavaScript will create four option buttons here -->
+        <div id="options-container"></div>
+
+        <!-- Display correct or wrong answer message -->
+        <p id="feedback"></p>
+
+        <!-- Next Question button -->
+        <button id="next-btn" disabled>
+            Next Question
+        </button>
+
+        <!-- Display final score and restart button -->
+        <div id="result-container"></div>
+
+    </div>
+
+
+    <!-- Connect JavaScript file -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>

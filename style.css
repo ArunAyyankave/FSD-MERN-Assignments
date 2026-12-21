@@ -1,0 +1,219 @@
+
+/* =====================================
+   STEP 1: BASIC STYLING
+===================================== */
+
+/* Remove default margin and padding */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body styling */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+
+    /* Center quiz container */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    min-height: 100vh;
+}
+
+
+/* =====================================
+   STEP 2: QUIZ CONTAINER
+===================================== */
+
+.quiz-container {
+    background-color: white;
+
+    width: 90%;
+    max-width: 550px;
+
+    padding: 30px;
+
+    border-radius: 12px;
+
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+
+/* =====================================
+   STEP 3: HEADING
+===================================== */
+
+h1 {
+    text-align: center;
+    color: #222;
+
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   STEP 4: QUESTION
+===================================== */
+
+#question-number {
+    color: #777;
+    font-size: 15px;
+
+    margin-bottom: 15px;
+}
+
+#question {
+    font-size: 21px;
+    color: #222;
+
+    margin-bottom: 25px;
+}
+
+
+/* =====================================
+   STEP 5: OPTION BUTTONS
+===================================== */
+
+#options-container {
+    display: flex;
+    flex-direction: column;
+
+    gap: 12px;
+}
+
+/* Individual option button */
+.option-btn {
+    padding: 14px;
+
+    border: 1px solid #ddd;
+    border-radius: 8px;
+
+    background-color: white;
+
+    text-align: left;
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+/* Hover effect */
+.option-btn:hover:not(:disabled) {
+    background-color: #eeeeee;
+}
+
+/* Correct answer - Green */
+.correct {
+    background-color: #28a745 !important;
+    color: white;
+    border-color: #28a745;
+}
+
+/* Wrong answer - Red */
+.wrong {
+    background-color: #dc3545 !important;
+    color: white;
+    border-color: #dc3545;
+}
+
+/* Disable option buttons */
+.option-btn:disabled {
+    cursor: not-allowed;
+}
+
+
+/* =====================================
+   STEP 6: FEEDBACK MESSAGE
+===================================== */
+
+#feedback {
+    margin-top: 20px;
+
+    font-size: 16px;
+    font-weight: bold;
+}
+
+
+/* =====================================
+   STEP 7: NEXT BUTTON
+===================================== */
+
+#next-btn {
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    background-color: #2563eb;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+/* Disabled next button */
+#next-btn:disabled {
+    background-color: #999;
+    cursor: not-allowed;
+}
+
+
+/* =====================================
+   STEP 8: FINAL RESULT
+===================================== */
+
+#result-container {
+    margin-top: 20px;
+    text-align: center;
+}
+
+#result-container h2 {
+    margin-bottom: 15px;
+}
+
+#result-container p {
+    font-size: 16px;
+}
+
+
+/* =====================================
+   STEP 9: RESTART BUTTON
+===================================== */
+
+#restart-btn {
+    margin-top: 20px;
+
+    padding: 12px 25px;
+
+    background-color: #28a745;
+    color: white;
+
+    border: none;
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+
+/* =====================================
+   STEP 10: MOBILE RESPONSIVE
+===================================== */
+
+@media (max-width: 480px) {
+
+    .quiz-container {
+        padding: 20px;
+    }
+
+    #question {
+        font-size: 18px;
+    }
+
+}
