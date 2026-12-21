@@ -1,0 +1,98 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - FashionHub</title>
+
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+
+
+    <div class="main-container">
+
+        <div class="login-box">
+
+            <div class="login-content">
+
+                <h1><a href="index.html" style="color:inherit;text-decoration:none;">FashionHub</a></h1>
+                <p class="subtitle">Welcome back. Please enter your details.</p>
+
+                <form id="login-form" novalidate>
+
+                    <!-- Email field -->
+                    <div class="form-group">
+                        <label for="login-email">Email</label>
+
+                        <div class="input-box" id="email-box">
+                            <span>✉</span>
+                            <input type="email" id="login-email" placeholder="Enter your email" required>
+                        </div>
+                        <p class="auth-error" id="email-error"></p>
+                    </div>
+
+                    <!-- Password field -->
+                    <div class="form-group">
+                        <div class="password-label">
+                            <label for="login-password">Password</label>
+                            <a href="#">Forgot Password?</a>
+                        </div>
+
+                        <div class="input-box" id="password-box">
+                            <span>♙</span>
+                            <input type="password" id="login-password" placeholder="••••••••" required>
+                            <button type="button" class="eye-icon" id="toggle-password" aria-label="Show password" aria-pressed="false" title="Show/Hide Password">
+                                <svg id="eye-open-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"/><circle cx="12" cy="12" r="3"/></svg>
+                                <svg id="eye-closed-icon" class="d-none" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17.94 17.94A10.07 10.07 0 0 1 12 20c-7 0-11-8-11-8a18.45 18.45 0 0 1 5.06-5.94"/><path d="M9.9 4.24A9.12 9.12 0 0 1 12 4c7 0 11 8 11 8a18.5 18.5 0 0 1-2.16 3.19"/><line x1="1" y1="1" x2="23" y2="23"/></svg>
+                            </button>
+                        </div>
+                        <p class="auth-error" id="password-error"></p>
+                    </div>
+
+                    <!-- Remember me -->
+                    <div class="remember-me">
+                        <input type="checkbox" id="remember">
+                        <label for="remember">Remember Me</label>
+                    </div>
+
+                    <button type="submit" class="login-btn">Login</button>
+                    <p class="auth-success" id="login-status"></p>
+
+                </form>
+
+                <!-- Social login -->
+                <div class="social-section">
+
+                    <div class="divider">
+                        <span>Or continue with</span>
+                    </div>
+
+                    <div class="social-buttons">
+                        <button type="button" class="social-btn">
+                            <strong>G</strong> Google
+                        </button>
+
+                        <button type="button" class="social-btn">
+                            <strong>f</strong> Facebook
+                        </button>
+                    </div>
+
+                </div>
+
+            </div>
+
+            <!-- Register link -->
+            <div class="register-link">
+                Don't have an account? <a href="register.html">Register</a>
+            </div>
+
+        </div>
+
+    </div>
+
+    <script src="js/auth.js"></script>
+</body>
+</html>
