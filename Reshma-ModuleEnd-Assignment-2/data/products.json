@@ -1,0 +1,147 @@
+
+[
+  {
+    "id": 1,
+    "name": "Wireless Headphones",
+    "category": "Electronics",
+    "price": 120,
+    "originalPrice": 150,
+    "rating": 4.5,
+    "imageUrl": "./images/headset.jpeg"
+  },
+  {
+    "id": 2,
+    "name": "Smart Watch",
+    "category": "Electronics",
+    "price": 180,
+    "originalPrice": 220,
+    "rating": 4.3,
+    "imageUrl": "./images/watch.jpeg"
+  },
+  {
+    "id": 3,
+    "name": "Bluetooth Speaker",
+    "category": "Electronics",
+    "price": 75,
+    "originalPrice": 100,
+    "rating": 4.2,
+    "imageUrl": "images/speakerr.jpeg"
+  },
+  {
+    "id": 4,
+    "name": "Laptop Backpack",
+    "category": "Electronics",
+    "price": 90,
+    "originalPrice": 110,
+    "rating": 4.4,
+    "imageUrl": "images/lapbag.jpeg"
+  },
+  {
+    "id": 5,
+    "name": "Structured Wool Coat",
+    "category": "Clothing",
+    "price": 890,
+    "originalPrice": 1000,
+    "rating": 4.8,
+    "imageUrl": "images/women_wool_coat.jpg"
+  },
+  {
+    "id": 6,
+    "name": "Cotton T-Shirt",
+    "category": "Clothing",
+    "price": 35,
+    "originalPrice": 45,
+    "rating": 4.1,
+    "imageUrl": "images/tshirts.jpeg"
+  },
+  {
+    "id": 7,
+    "name": "Casual Shirt",
+    "category": "Clothing",
+    "price": 55,
+    "originalPrice": 70,
+    "rating": 4.3,
+    "imageUrl": "images/shirts.jpeg"
+  },
+  {
+    "id": 8,
+    "name": "Denim Jeans",
+    "category": "Clothing",
+    "price": 65,
+    "originalPrice": 85,
+    "rating": 4.5,
+    "imageUrl": "images/denimJeans.jpeg"
+  },
+  {
+    "id": 9,
+    "name": "Leather Sneakers",
+    "category": "Footwear",
+    "price": 210,
+    "originalPrice": 250,
+    "rating": 4.6,
+    "imageUrl": "images/leather_sneakers.jpg"
+  },
+  {
+    "id": 10,
+    "name": "Running Shoes",
+    "category": "Footwear",
+    "price": 95,
+    "originalPrice": 120,
+    "rating": 4.4,
+    "imageUrl": "images/running_shoes.jpeg"
+  },
+  {
+    "id": 11,
+    "name": "Women Sandals",
+    "category": "Footwear",
+    "price": 210,
+    "originalPrice": 250,
+    "rating": 4.6,
+    "imageUrl": "images/Women Sandals.jpeg"
+  },
+  {
+    "id": 12,
+    "name": "Women Shoes",
+    "category": "Footwear",
+    "price": 95,
+    "originalPrice": 120,
+    "rating": 4.4,
+    "imageUrl": "images/women_shoes.jpeg"
+  },
+  {
+    "id": 13,
+    "name": "AI & ML",
+    "category": "Books",
+    "price": 40,
+    "originalPrice": 50,
+    "rating": 4.7,
+    "imageUrl": "images/aiml.jpeg"
+  },
+  {
+    "id": 14,
+    "name": "What is coding?",
+    "category": "Books",
+    "price": 30,
+    "originalPrice": 40,
+    "rating": 4.5,
+    "imageUrl": "images/coding.jpeg"
+  },
+  {
+    "id": 15,
+    "name": "Python Programming",
+    "category": "Books",
+    "price": 30,
+    "originalPrice": 40,
+    "rating": 4.5,
+    "imageUrl": "images/python.jpeg"
+  },
+  {
+    "id": 16,
+    "name": "Cybersecurity",
+    "category": "Books",
+    "price": 30,
+    "originalPrice": 40,
+    "rating": 4.5,
+    "imageUrl": "images/Cybersecurity.jpeg"
+  }
+]
