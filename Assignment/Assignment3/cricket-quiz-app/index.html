@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cricket Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h1>🏏 Cricket Quiz</h1>
+        <div id="quiz-box">
+            <p id="question-number"></p>
+            <h2 id="question">Question will appear here</h2>
+            <div id="options"></div>
+            <p id="feedback"></p>
+            <button id="next-btn" disabled>Next Question</button>
+        </div>
+        <div id="result-box" style="display: none;">
+            <h2>Quiz Completed!</h2>
+            <h3 id="final-score"></h3>
+            <p id="message"></p>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
