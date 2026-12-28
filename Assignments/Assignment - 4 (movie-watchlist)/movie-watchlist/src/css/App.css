@@ -1,0 +1,72 @@
+.app {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+header {
+  margin-bottom: 20px;
+}
+
+header h1 {
+  font-size: 32px;
+  margin-bottom: 4px;
+}
+
+header p {
+  color: #aaaaaa;
+}
+
+.filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.filter {
+  background-color: transparent;
+  color: #ffffff;
+  border: 1px solid #444444;
+  border-radius: 20px;
+  padding: 6px 14px;
+}
+
+.filter:hover {
+  border-color: #f5c518;
+}
+
+.filter.active {
+  background-color: #f5c518;
+  border-color: #f5c518;
+  color: #121212;
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 1fr 300px;
+  gap: 24px;
+  align-items: start;
+}
+
+.movie-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+  gap: 16px;
+}
+
+.message {
+  text-align: center;
+  padding: 40px;
+  color: #aaaaaa;
+}
+
+.error {
+  color: #e74c3c;
+}
+
+@media (max-width: 760px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+}

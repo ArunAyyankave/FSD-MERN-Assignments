@@ -1,0 +1,43 @@
+.watchlist {
+  background-color: #1e1e1e;
+  border: 1px solid #333333;
+  border-radius: 8px;
+  padding: 16px;
+}
+
+.watchlist h2 {
+  font-size: 20px;
+  margin-bottom: 12px;
+}
+
+.empty {
+  color: #aaaaaa;
+  font-size: 14px;
+}
+
+.watchlist ul {
+  list-style: none;
+}
+
+.watchlist li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 0;
+  border-bottom: 1px solid #333333;
+}
+
+.watchlist li span {
+  display: block;
+  font-size: 13px;
+  color: #aaaaaa;
+}
+
+.watchlist li button {
+  background-color: transparent;
+  color: #e74c3c;
+  border: 1px solid #e74c3c;
+  border-radius: 6px;
+  padding: 4px 10px;
+}

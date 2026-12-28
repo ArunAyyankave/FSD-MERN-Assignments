@@ -1,0 +1,98 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "year": 2010,
+    "rating": 8.8,
+    "image": "/images/inception.jpg"
+  },
+  {
+    "id": 2,
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008,
+    "rating": 9,
+    "image": "/images/the-dark-knight.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Mad Max: Fury Road",
+    "genre": "Action",
+    "year": 2015,
+    "rating": 8.1,
+    "image": "/images/mad-max-fury-road.jpg"
+  },
+  {
+    "id": 4,
+    "title": "The Grand Budapest Hotel",
+    "genre": "Comedy",
+    "year": 2014,
+    "rating": 8.1,
+    "image": "/images/the-grand-budapest-hotel.png"
+  },
+  {
+    "id": 5,
+    "title": "Superbad",
+    "genre": "Comedy",
+    "year": 2007,
+    "rating": 7.6,
+    "image": "/images/superbad.png"
+  },
+  {
+    "id": 6,
+    "title": "The Shawshank Redemption",
+    "genre": "Drama",
+    "year": 1994,
+    "rating": 9.3,
+    "image": "/images/the-shawshank-redemption.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Forrest Gump",
+    "genre": "Drama",
+    "year": 1994,
+    "rating": 8.8,
+    "image": "/images/forrest-gump.jpg"
+  },
+  {
+    "id": 8,
+    "title": "Se7en",
+    "genre": "Thriller",
+    "year": 1995,
+    "rating": 8.6,
+    "image": "/images/se7en.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Gone Girl",
+    "genre": "Thriller",
+    "year": 2014,
+    "rating": 8.1,
+    "image": "/images/gone-girl.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "rating": 8.7,
+    "image": "/images/interstellar.jpg"
+  },
+  {
+    "id": 11,
+    "title": "La La Land",
+    "genre": "Romance",
+    "year": 2016,
+    "rating": 8,
+    "image": "/images/la-la-land.png"
+  },
+  {
+    "id": 12,
+    "title": "Pride & Prejudice",
+    "genre": "Romance",
+    "year": 2005,
+    "rating": 7.8,
+    "image": "/images/pride-prejudice.jpg"
+  }
+]
