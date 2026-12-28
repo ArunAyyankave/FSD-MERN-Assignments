@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Home - ShopNest</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="css/style.css" rel="stylesheet">
+</head>
+<body>
+  <header class="site-header bg-white border-bottom">
+    <nav class="container site-nav" aria-label="Main navigation">
+      <a class="navbar-brand logo" href="index.html">ShopNest</a>
+      <ul class="site-nav-links list-unstyled mb-0">
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="products.html">Products</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact Us</a></li>
+      </ul>
+      <form class="header-search" action="products.html" method="get" role="search">
+        <label class="visually-hidden" for="siteSearch">Search products</label>
+        <input class="form-control form-control-sm" id="siteSearch" type="search" name="search" placeholder="Search products...">
+        <button class="btn btn-dark btn-sm" type="submit">Search</button>
+      </form>
+      <div class="nav-actions">
+        <a href="wishlist.html" aria-label="Wishlist"><img class="ui-icon" src="images/heart.svg" alt=""></a>
+        <a href="cart.html" aria-label="Cart"><img class="ui-icon" src="images/cart3.svg" alt=""> Cart</a>
+        <a class="btn btn-outline-dark btn-sm" href="login.html">Login</a>
+        <a class="btn btn-dark btn-sm" href="register.html">Register</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>New Season Collection</h1>
+        <p class="lead">Discover fashion, gadgets and books at unbeatable prices.</p>
+        <a href="products.html" class="btn btn-light btn-lg me-2">Shop Now</a>
+        <a href="products.html#deals" class="btn btn-outline-light btn-lg">View Deals</a>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <h2 class="section-title">Shop by Category</h2>
+        <div class="row g-3">
+          <div class="col-6 col-md-3"><a class="category-box" href="products.html#electronics"><img class="category-image" src="images/headphones.jpg" alt="">Electronics</a></div>
+          <div class="col-6 col-md-3"><a class="category-box" href="products.html#clothing"><img class="category-image" src="images/coat.jpg" alt="">Clothing</a></div>
+          <div class="col-6 col-md-3"><a class="category-box" href="products.html#footwear"><img class="category-image" src="images/sneakers.jpg" alt="">Footwear</a></div>
+          <div class="col-6 col-md-3"><a class="category-box" href="products.html#books"><img class="category-image" src="images/novel.jpg" alt="">Books</a></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section pt-0">
+      <div class="container">
+        <h2 class="section-title">Featured Products</h2>
+        <div class="row g-4">
+          <div class="col-6 col-md-4 col-lg-3"><article class="card product-card h-100">
+            <a href="product-details.html#wireless-headphones" class="product-img"><img src="images/headphones.jpg" alt="Wireless headphones"></a>
+            <div class="card-body"><small class="text-muted">Electronics</small><h3 class="h6 mt-1">Wireless Headphones</h3>
+              <div class="stars" role="img" aria-label="4 out of 5 stars"><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star.svg" alt=""></div>
+              <p class="mb-2"><del class="text-muted">$89</del> <strong>$59</strong></p><a class="btn btn-dark btn-sm w-100" href="cart.html">Add to Cart</a>
+            </div></article></div>
+          <div class="col-6 col-md-4 col-lg-3"><article class="card product-card h-100">
+            <a href="product-details.html#smart-watch" class="product-img"><img src="images/smartwatch.jpg" alt="Smart watch"></a>
+            <div class="card-body"><small class="text-muted">Electronics</small><h3 class="h6 mt-1">Smart Watch</h3>
+              <div class="stars" role="img" aria-label="5 out of 5 stars"><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""></div>
+              <p class="mb-2"><del class="text-muted">$149</del> <strong>$99</strong></p><a class="btn btn-dark btn-sm w-100" href="cart.html">Add to Cart</a>
+            </div></article></div>
+          <div class="col-6 col-md-4 col-lg-3"><article class="card product-card h-100">
+            <a href="product-details.html#structured-wool-coat" class="product-img"><img src="images/coat.jpg" alt="Structured wool coat"></a>
+            <div class="card-body"><small class="text-muted">Clothing</small><h3 class="h6 mt-1">Structured Wool Coat</h3>
+              <div class="stars" role="img" aria-label="5 out of 5 stars"><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""></div>
+              <p class="mb-2"><del class="text-muted">$180</del> <strong>$120</strong></p><a class="btn btn-dark btn-sm w-100" href="cart.html">Add to Cart</a>
+            </div></article></div>
+          <div class="col-6 col-md-4 col-lg-3"><article class="card product-card h-100">
+            <a href="product-details.html#classic-white-shirt" class="product-img"><img src="images/shirt.jpg" alt="Classic white shirt"></a>
+            <div class="card-body"><small class="text-muted">Clothing</small><h3 class="h6 mt-1">Classic White Shirt</h3>
+              <div class="stars" role="img" aria-label="4 out of 5 stars"><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star.svg" alt=""></div>
+              <p class="mb-2"><del class="text-muted">$50</del> <strong>$35</strong></p><a class="btn btn-dark btn-sm w-100" href="cart.html">Add to Cart</a>
+            </div></article></div>
+          <div class="col-6 col-md-4 col-lg-3"><article class="card product-card h-100">
+            <a href="product-details.html#running-sneakers" class="product-img"><img src="images/sneakers.jpg" alt="Running sneakers"></a>
+            <div class="card-body"><small class="text-muted">Footwear</small><h3 class="h6 mt-1">Running Sneakers</h3>
+              <div class="stars" role="img" aria-label="4 out of 5 stars"><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star.svg" alt=""></div>
+              <p class="mb-2"><del class="text-muted">$110</del> <strong>$75</strong></p><a class="btn btn-dark btn-sm w-100" href="cart.html">Add to Cart</a>
+            </div></article></div>
+          <div class="col-6 col-md-4 col-lg-3"><article class="card product-card h-100">
+            <a href="product-details.html#leather-boots" class="product-img"><img src="images/boots.jpg" alt="Leather boots"></a>
+            <div class="card-body"><small class="text-muted">Footwear</small><h3 class="h6 mt-1">Leather Boots</h3>
+              <div class="stars" role="img" aria-label="5 out of 5 stars"><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""><img class="rating-star" src="images/star-fill.svg" alt=""></div>
+              <p class="mb-2"><del class="text-muted">$130</del> <strong>$95</strong></p><a class="btn btn-dark btn-sm w-100" href="cart.html">Add to Cart</a>
+            </div></article></div>
+        </div>
+        <div class="text-center mt-4"><a href="products.html" class="btn btn-outline-dark">View All Products</a></div>
+      </div>
+    </section>
+
+    <section class="newsletter">
+      <div class="container">
+        <h2>Join our Newsletter</h2>
+        <p>Get 10% off your first order.</p>
+        <form class="newsletter-form" action="mailto:hello@shopnest.com" method="post" enctype="text/plain">
+          <label class="visually-hidden" for="newsletterEmail">Your email</label>
+          <input type="email" class="form-control" id="newsletterEmail" name="Email" placeholder="Your email" required>
+          <button class="btn btn-light" type="submit">Subscribe</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <section class="col-md-3"><h2 class="h5">About ShopNest</h2><p>Quality fashion, electronics and books at friendly prices.</p></section>
+        <nav class="col-md-3" aria-label="Footer navigation"><h2 class="h5">Quick Links</h2><ul class="list-unstyled">
+          <li><a href="index.html">Home</a></li><li><a href="products.html">Products</a></li><li><a href="about.html">About Us</a></li><li><a href="contact.html">Contact Us</a></li><li><a href="wishlist.html">Wishlist</a></li><li><a href="cart.html">Cart</a></li>
+        </ul></nav>
+        <section class="col-md-3"><h2 class="h5">Contact</h2><p class="mb-1"><img class="inline-icon" src="images/geo-alt-fill.svg" alt="">12 Market Street, Kochi</p><p class="mb-1"><img class="inline-icon" src="images/telephone-fill.svg" alt="">+91 98765 43210</p><p><img class="inline-icon" src="images/envelope-fill.svg" alt="">hello@shopnest.com</p></section>
+        <nav class="col-md-3" aria-label="Social media"><h2 class="h5">Social Media</h2><ul class="list-unstyled"><li><a href="https://www.facebook.com">Facebook</a></li><li><a href="https://www.instagram.com">Instagram</a></li><li><a href="https://www.twitter.com">Twitter</a></li></ul></nav>
+      </div>
+      <p class="text-center mt-4 mb-0 small">© 2026 ShopNest. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
+</html>
