@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "genre": "Sci-Fi",
+    "year": 2010,
+    "rating": 8.8
+  },
+  {
+    "id": 2,
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008,
+    "rating": 9.0
+  },
+  {
+    "id": 3,
+    "title": "3 Idiots",
+    "genre": "Comedy",
+    "year": 2009,
+    "rating": 8.4
+  },
+  {
+    "id": 4,
+    "title": "Godfather",
+    "genre": "Drama",
+    "year": 1972,
+    "rating": 9.3
+  },
+  {
+    "id": 5,
+    "title": "Avengers: Endgame",
+    "genre": "Action",
+    "year": 2019,
+    "rating": 8.4
+  },
+  {
+    "id": 6,
+    "title": "Transformers: Revenge of the Fallen",
+    "genre": "Action",
+    "year": 2009,
+    "rating": 7.7
+  },
+  {
+    "id": 7,
+    "title": "Interstellar",
+    "genre": "Sci-Fi",
+    "year": 2014,
+    "rating": 8.7
+  },
+  {
+    "id": 8,
+    "title": "Conjuring",
+    "genre": "Horror",
+    "year": 2014,
+    "rating": 8.8
+  }
+]
