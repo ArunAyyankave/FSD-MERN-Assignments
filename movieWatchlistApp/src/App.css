@@ -1,0 +1,199 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #10111b;
+    color: #ffffff;
+    font-family: Arial, sans-serif;
+}
+
+.app-container {
+    max-width: 1200px;
+    margin: auto;
+    padding: 40px 25px;
+}
+
+/* Header */
+
+.app-header {
+    margin-bottom: 40px;
+}
+
+.app-header h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+    color: #ffffff;
+}
+
+.app-header p {
+    color: #a5a5b5;
+    font-size: 15px;
+}
+
+/* Movies section */
+
+.movies-section h2,
+.watchlist-content h2 {
+    font-size: 24px;
+    margin-bottom: 20px;
+}
+
+/* Genre filters */
+
+.genre-filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin-bottom: 30px;
+}
+
+.genre-filters button {
+    background-color: #222438;
+    color: #ffffff;
+    border: 1px solid #343750;
+    padding: 10px 20px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.genre-filters button:hover {
+    background-color: #8055e8;
+}
+
+/* Movie cards */
+
+.movies-grid,
+.watchlist-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.movie-card,
+.watchlist-card {
+    background-color: #1b1d2c;
+    border: 1px solid #303247;
+    border-radius: 12px;
+    padding: 22px;
+    transition: 0.3s;
+}
+
+.movie-card:hover,
+.watchlist-card:hover {
+    transform: translateY(-4px);
+    border-color: #8055e8;
+}
+
+.movie-genre {
+    display: inline-block;
+    background-color: #342750;
+    color: #c5aaff;
+    padding: 5px 12px;
+    border-radius: 15px;
+    font-size: 12px;
+    margin-bottom: 15px;
+}
+
+.movie-card h3,
+.watchlist-card h3 {
+    font-size: 19px;
+    margin-bottom: 15px;
+}
+
+.movie-card p,
+.watchlist-card p {
+    color: #b4b5c5;
+    margin-bottom: 10px;
+    font-size: 14px;
+}
+
+/* Buttons */
+
+.add-button,
+.remove-button {
+    border: none;
+    border-radius: 7px;
+    padding: 10px 16px;
+    cursor: pointer;
+    font-size: 13px;
+    margin-top: 12px;
+    transition: 0.3s;
+}
+
+.add-button {
+    background-color: #8055e8;
+    color: white;
+}
+
+.add-button:hover:not(:disabled) {
+    background-color: #986ff5;
+}
+
+.add-button:disabled {
+    background-color: #414052;
+    color: #c5c2d0;
+    cursor: not-allowed;
+}
+
+.remove-button {
+    background-color: #44232c;
+    color: #ff9baa;
+}
+
+.remove-button:hover {
+    background-color: #773342;
+}
+
+/* Watchlist */
+
+.watchlist-section {
+    margin-top: 55px;
+    padding-top: 30px;
+    border-top: 1px solid #303247;
+}
+
+/* Messages */
+
+.loading-message,
+.empty-message {
+    color: #aaaabd;
+    padding: 20px 0;
+}
+
+/* Responsive */
+
+@media (max-width: 768px) {
+    .movies-grid,
+    .watchlist-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .movies-grid,
+    .watchlist-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .app-header h1 {
+        font-size: 28px;
+    }
+}
+.loading-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    padding: 50px 0;
+    gap: 15px;
+}
+
+.loading-container p {
+    color: #aaaabd;
+    font-size: 14px;
+}
