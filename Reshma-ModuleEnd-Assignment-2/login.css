@@ -1,0 +1,87 @@
+main{
+    background-color: #f4f4f4;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    padding: 55px;
+}
+.page-wrapper{
+    background-color: #fff;
+    border-radius: 10px;
+    width: 450px;
+    overflow: hidden;
+    box-shadow: rgba(0, 0, 0, 0.05) 0px 6px 24px 0px, rgba(0, 0, 0, 0.08) 0px 0px 0px 1px;
+}
+.login_canvas{
+    padding: 17px 30px;
+}
+.header{
+    text-align: center;
+}
+.login_canvas h2{
+    font-size: 33px;
+    font-weight: 800;
+    font-family: "Archivo Black", sans-serif;
+}
+ a.brand{
+    text-decoration: none;
+ }
+.brand h1{
+    font-family: "Archivo Black", sans-serif;
+    font-size: 33px;
+    color: #111;
+    cursor: pointer;
+}
+.email_section label,
+.password_section label{
+    font-weight: 500;
+}
+.password_section{
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+.password_section input{
+    grid-column: 1 / 3;
+}
+.password_section .forgot{
+    text-decoration: none;
+    color: #302a2a;
+    font-size: 13px;
+}
+.submit{
+    width: 100%;
+    margin-bottom: 10px;
+}
+.form-check label{
+    font-size: 13px;
+}
+.social_buttons{
+    display: flex;
+    gap: 12px;
+    flex-direction: row;
+}
+.google,.facebook{
+    width: 50%;
+}
+footer{
+    margin-top: 13px;
+    background-color: #f4f4f4;
+
+}
+footer .signup_link{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 13px;
+    padding:12px 0px;
+}
+.signup_link p{
+    margin:0
+}
+/* Validation */
+.email_error,
+.password_error {
+    color: red;
+    font-size: 12px;
+    margin-top: 4px;
+}
