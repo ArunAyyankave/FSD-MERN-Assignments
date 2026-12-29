@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login | YNot</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="login.js" defer></script>
+</head>
+
+<body>
+    <header class="header"><a class="logo" href="index.html">YNot</a>
+        <nav><a href="index.html">Home</a><a href="productcollection.html">Products</a><a href="about.html">About Us</a><a
+                href="contact.html">Contact Us</a></nav>
+        <div class="account-links"><a href="wishlist.html">Wishlist</a><a href="register.html">Register</a><a
+                href="login.html">Login</a><a href="checkout.html">Bag (0)</a></div>
+    </header>
+    <main class="page-section form-page">
+        <p class="small-title">WELCOME BACK</p>
+        <h1 class="page-heading">Login</h1>
+        <p class="page-intro">Sign in to your YNot account.</p>
+        <form id="login-form" class="simple-form">
+            <label for="login-email">Email address</label>
+            <input id="login-email" name="email" type="email" placeholder="you@example.com" autocomplete="email"
+                required>
+            <label for="login-password">Password</label>
+            <input id="login-password" name="password" type="password" autocomplete="current-password" minlength="8"
+                aria-describedby="password-help" required>
+            <small id="password-help" class="field-help">Use at least 8 characters.</small>
+            <button class="button" type="submit">Login</button>
+            <p id="login-message" class="form-message" role="status" aria-live="polite"></p>
+        </form>
+        <p class="help-note">This sample form does not sign in. New here? <a href="register.html">Create an account</a>.
+        </p>
+    </main>
+    <footer>
+        <p>YNot · Men's casual wear for every day</p>
+        <div><a href="about.html">About Us</a><a href="contact.html">Contact</a></div><small>© 2025 YNot</small>
+    </footer>
+</body>
+
+</html>
