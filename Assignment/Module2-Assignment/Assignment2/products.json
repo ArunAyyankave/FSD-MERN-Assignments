@@ -1,0 +1,47 @@
+[ 
+  {
+    "id": 1,
+    "name": "Classic Crew T-Shirt",
+    "category": "Clothing",
+    "price": 799,
+    "originalPrice": 999,
+    "rating": 4.5,
+    "imageUrl": "Images/classic-tee.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Everyday Black Tee",
+    "category": "Clothing",
+    "price": 699,
+    "originalPrice": 899,
+    "rating": 4.4,
+    "imageUrl": "Images/black-tee.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Everyday Jacket",
+    "category": "Clothing",
+    "price": 2499,
+    "originalPrice": 2999,
+    "rating": 4.7,
+    "imageUrl": "Images/everyday-jacket.jpg"
+  },
+  {
+    "id": 4,
+    "name": "Everyday Sneakers",
+    "category": "Footwear",
+    "price": 1999,
+    "originalPrice": 2499,
+    "rating": 4.6,
+    "imageUrl": "Images/everyday-sneakers.jpg"
+  },
+  {
+    "id": 5,
+    "name": "Street Sneakers",
+    "category": "Footwear",
+    "price": 2199,
+    "originalPrice": 2799,
+    "rating": 4.5,
+    "imageUrl": "Images/street-sneakers.jpg"
+  } 
+]

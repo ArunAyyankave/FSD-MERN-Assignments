@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Products | YNot</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="store.js" defer></script>
+</head>
+
+<body>
+    <header class="header">
+        <a class="logo" href="index.html">YNot</a>
+        <nav><a href="index.html">Home</a><a href="productcollection.html">Products</a><a href="about.html">About Us</a><a
+                href="contact.html">Contact Us</a></nav>
+        <div class="account-links"><a href="wishlist.html">Wishlist</a><a href="register.html">Register</a><a
+                href="login.html">Login</a><a href="#cart">Bag (<span id="cart-count" aria-live="polite">0</span>)</a></div>
+    </header>
+    <main class="page-section store-section">
+        <p class="small-title">SHOP YNOT</p>
+        <h1 class="page-heading">Men's collection</h1>
+        <p class="page-intro">Everyday clothes made easy: T-shirts, jackets and shoes.</p>
+        <label class="store-search-label" for="product-search">Find something you like</label>
+        <input id="product-search" class="store-search" type="search" placeholder="Search products..." autocomplete="off">
+        <div class="store-layout">
+            <section class="store-products" aria-label="Product collection">
+                <div class="store-heading">
+                    <h2>Our collection</h2>
+                    <span id="product-count"></span>
+                </div>
+                <div class="store-categories" role="group" aria-label="Filter products by category">
+                    <button class="store-category active" type="button" data-category="All" aria-pressed="true">All</button>
+                    <button class="store-category" type="button" data-category="Clothing" aria-pressed="false">Clothing</button>
+                    <button class="store-category" type="button" data-category="Footwear" aria-pressed="false">Footwear</button>
+                </div>
+                <p id="app-message" class="store-message" role="status" aria-live="polite"></p>
+                <div id="product-grid" class="product-grid"></div>
+                <p id="no-products" class="empty-message" hidden>No products found. Try another search or category.</p>
+            </section>
+            <aside id="cart" class="store-cart" aria-labelledby="cart-title">
+                <h2 id="cart-title">Your bag <span id="cart-heading-count">(0)</span></h2>
+                <div id="cart-items" class="store-cart-items"></div>
+                <p id="empty-cart" class="empty-message">Your bag is empty for now.</p>
+                <div class="store-total"><strong>Total</strong><strong id="cart-total">₹0</strong></div>
+            </aside>
+        </div>
+    </main>
+    <footer>
+        <p>YNot · Men's casual wear for every day</p>
+        <div><a href="about.html">About Us</a><a href="contact.html">Contact</a><a href="wishlist.html">Wishlist</a>
+        </div><small>© 2026 YNot</small>
+    </footer>
+</body>
+
+</html>
