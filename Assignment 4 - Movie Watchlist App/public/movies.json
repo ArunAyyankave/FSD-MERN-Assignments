@@ -1,0 +1,83 @@
+
+[
+  {
+    "id": 1,
+    "title": "Inception",
+    "genre": "Action",
+    "year": 2010,
+    "rating": 8.8,
+    "poster": "https://image.tmdb.org/t/p/w500/oYuLEt3zVCKq57qu2F8dT7NIa6f.jpg"
+  },
+  {
+    "id": 2,
+    "title": "The Dark Knight",
+    "genre": "Action",
+    "year": 2008,
+    "rating": 9.0,
+    "poster": "https://image.tmdb.org/t/p/w500/qJ2tW6WMUDux911r6m7haRef0WH.jpg"
+  },
+  {
+    "id": 3,
+    "title": "Interstellar",
+    "genre": "Drama",
+    "year": 2014,
+    "rating": 8.7,
+    "poster": "https://image.tmdb.org/t/p/w500/gEU2QniE6E77NI6lCU6MxlNBvIx.jpg"
+  },
+  {
+    "id": 4,
+    "title": "The Hangover",
+    "genre": "Comedy",
+    "year": 2009,
+    "rating": 7.7,
+    "poster": "https://image.tmdb.org/t/p/w500/uluhlXubGu1VxU63X9VHCLWDAYP.jpg"
+  },
+  {
+    "id": 5,
+    "title": "La La Land",
+    "genre": "Drama",
+    "year": 2016,
+    "rating": 8.0,
+    "poster": "https://image.tmdb.org/t/p/w500/uDO8zWDhfWwoFdKS4fzkUJt0Rf0.jpg"
+  },
+  {
+    "id": 6,
+    "title": "The Conjuring",
+    "genre": "Horror",
+    "year": 2013,
+    "rating": 7.5,
+    "poster": "https://image.tmdb.org/t/p/w500/wVYREutTvI2tmxr6ujrHT704wGF.jpg"
+  },
+  {
+    "id": 7,
+    "title": "Coco",
+    "genre": "Animation",
+    "year": 2017,
+    "rating": 8.4,
+    "poster": "https://image.tmdb.org/t/p/w500/gGEsBPAijhVUFoiNpgZXqRVWJt2.jpg"
+  },
+  {
+    "id": 8,
+    "title": "The Matrix",
+    "genre": "Sci-Fi",
+    "year": 1999,
+    "rating": 8.7,
+    "poster": "https://image.tmdb.org/t/p/w500/f89XL4kJ7h4m4kQ6g0k1y3.jpg"
+  },
+  {
+    "id": 9,
+    "title": "Knives Out",
+    "genre": "Thriller",
+    "year": 2019,
+    "rating": 7.9,
+    "poster": "https://image.tmdb.org/t/p/w500/pThyQovXQrw2m0s9x82twj48Jq4.jpg"
+  },
+  {
+    "id": 10,
+    "title": "Spider-Man: Into the Spider-Verse",
+    "genre": "Animation",
+    "year": 2018,
+    "rating": 8.4,
+    "poster": "https://image.tmdb.org/t/p/w500/iiZZdoQBEYBv6id8su7ImL0oCbD.jpg"
+  }
+]
